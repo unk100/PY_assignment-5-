@@ -54,4 +54,5 @@ for acc in accounts:
 
 highest_balance_acc = max(accounts, key=lambda acc: acc.balance)
 
-print("\nAccount with Highest Balance:", highest_balance_acc.display_details())
+print("\nAccount with Highest Balance:")
+highest_balance_acc.display_details()
