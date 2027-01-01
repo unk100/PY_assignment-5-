@@ -28,4 +28,5 @@ for emp in employees:
 
 highest_paid = max(employees, key=lambda emp: emp.tot_sal)
 
-print("\nHighest Paid Employee:", highest_paid.displayinfo())
+print("\nHighest Paid Employee:")
+highest_paid.displayinfo()
